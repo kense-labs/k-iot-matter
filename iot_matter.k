@@ -1,7 +1,7 @@
 namespace iot_matter;
 
 import std;
-import .internal.core;
+import .internal.iot_matter_core;
 
 struct ClusterReading {
     ok:         bool = false,
@@ -19,7 +19,7 @@ fn matter_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn read_cluster(endpoint: i64, cluster_id: i64, data_ver: i64, last_ver: i64, attr_val: i64) -> ClusterReading {
-    if !core::valid_endpoint(endpoint) || cluster_id <= 0 {
+    if !iot_matter_core::valid_endpoint(endpoint) || cluster_id <= 0 {
         return ClusterReading { ok: false, rc: 1, .. };
     }
     if data_ver <= last_ver {
