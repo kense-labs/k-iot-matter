@@ -1,6 +1,6 @@
 # k-iot-matter
 
-K1864 · 智能设备模型 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1864 · 智能设备模型 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Matter 智能设备数据模型 Cluster 属性读取与数据版本单调递增校验，防止断线重放过期 Cluster 快照覆盖新版本。
 
@@ -11,7 +11,7 @@ Matter 智能设备数据模型 Cluster 属性读取与数据版本单调递增�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import iot_matter;`：
 
 ```sh
-k add kense-labs/k-iot-matter --version "^0.1.0"
+k add kense-labs/k-iot-matter --version "^0.1.1"
 k lock
 k audit
 ```
