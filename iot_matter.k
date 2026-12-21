@@ -12,13 +12,13 @@ struct ClusterReading {
     attr_val:   i64  = 0,
 }
 
-fn matter_diagnostic(rc: i64) -> const u8[:] {
+inline fn matter_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_matter_endpoint_or_cluster"; }
     return "stale_or_replayed_cluster_version";
 }
 
-fn read_cluster(endpoint: i64, cluster_id: i64, data_ver: i64, last_ver: i64, attr_val: i64) -> ClusterReading {
+inline fn read_cluster(endpoint: i64, cluster_id: i64, data_ver: i64, last_ver: i64, attr_val: i64) -> ClusterReading {
     if !iot_matter_core::valid_endpoint(endpoint) || cluster_id <= 0 {
         return ClusterReading { ok: false, rc: 1, .. };
     }
