@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `dc7ac3217ee7840fa0c857e4705a721f9adbf263`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `48bd849bec2a38b359ec1902a3d06a1a14cdff79`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为Matter 智能设备数据模型 Cluster 属性读取与数据版本单调递增校验，防止断线重放过期 Cluster 快照覆盖新版本。
 - [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 2 个，为假的有 14 个。
 - 输入边界为端点、Cluster ID 与新旧 DataVersion 组合共 16 组 Matter 读取验证。
